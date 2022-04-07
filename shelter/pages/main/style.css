@@ -85,6 +85,9 @@ body {
 :root {
   --text-color: #545454;
   --bg-color: #fff;
+  --primary-color: #f1cdb3;
+  --dark-s-color: #cdcdcd;
+  --light-s-color: #fafafa;
 }
 
 .wrapper {
@@ -99,10 +102,77 @@ body {
           flex-direction: column;
 }
 
-.container {
+[class*="__container"] {
   max-width: 1230px;
   margin: 0 auto;
   padding: 0 15px;
+}
+
+.header {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+.header__container {
+  min-height: 180px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.header__logo {
+  cursor: default;
+}
+
+.logo__title {
+  font-family: "Georgia";
+  font-size: 32px;
+  line-height: 110%;
+  letter-spacing: 0.06em;
+  color: var(--primary-color);
+  margin: 0 0 10px 0;
+}
+
+.logo__subtitle {
+  font-size: 13px;
+  line-height: calc(13 / 15 * 100%);
+  letter-spacing: 0.1em;
+  color: #fff;
+}
+
+.menu__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.menu__item {
+  margin: 0 0 0 35px;
+}
+
+.menu__link {
+  line-height: 160%;
+  color: var(--dark-s-color);
+  -webkit-transition: color 0.3s ease 0s;
+  transition: color 0.3s ease 0s;
+}
+
+.menu__link:hover {
+  color: var(--light-s-color);
+}
+
+.menu__link_active {
+  color: var(--light-s-color);
+  border-bottom: 3px solid var(--primary-color);
 }
 
 .main {

@@ -6,6 +6,9 @@
 :root {
   --text-color: #545454;
   --bg-color: #fff;
+  --primary-color: #f1cdb3;
+  --dark-s-color: #cdcdcd;
+  --light-s-color: #fafafa;
 }
 // Wrapper------------------------------------
 .wrapper {
@@ -15,7 +18,7 @@
   flex-direction: column;
 }
 // Container----------------------------------
-.container {
+[class*="__container"] {
   max-width: 1230px;
   margin: 0 auto;
   padding: 0 15px;
