@@ -11,6 +11,7 @@
   --dark-s-color: #cdcdcd;
   --light-s-color: #fafafa;
   --dark-3xl-color: #292929;
+  --dark-xl-color: #4c4c4c;
 }
 // Wrapper------------------------------------
 .wrapper {
@@ -60,6 +61,8 @@
 
   &__not-only {
   }
+  &__about {
+  }
 }
 // Not-only-----------------------------------
 .not-only {
@@ -107,3 +110,43 @@
   &__button {
   }
 }
+// About--------------------------------------
+.about {
+  padding: 80px 0 100px;
+
+  &__container {
+    display: flex;
+  }
+
+  &__image {
+    margin: 0 120px 0 0;
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  &__content {
+  }
+}
+.content-about {
+  max-width: 430px;
+  & > *:not(:last-child) {
+    margin: 0 0 25px;
+  }
+
+  &__title {
+    font-family: Georgia;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: 0.06em;
+    color: var(--text-color);
+  }
+
+  &__text {
+    font-size: 15px;
+    line-height: 160%;
+    color: var(--dark-xl-color);
+  }
+}
+

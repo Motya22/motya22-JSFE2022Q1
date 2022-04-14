@@ -90,6 +90,7 @@ body {
   --dark-s-color: #cdcdcd;
   --light-s-color: #fafafa;
   --dark-3xl-color: #292929;
+  --dark-xl-color: #4c4c4c;
 }
 
 .wrapper {
@@ -260,4 +261,44 @@ body {
   font-size: 15px;
   line-height: 160%;
   color: var(--dark-s-color);
+}
+
+.about {
+  padding: 80px 0 100px;
+}
+
+.about__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.about__image {
+  margin: 0 120px 0 0;
+}
+
+.about__image img {
+  max-width: 100%;
+}
+
+.content-about {
+  max-width: 430px;
+}
+
+.content-about > *:not(:last-child) {
+  margin: 0 0 25px;
+}
+
+.content-about__title {
+  font-family: Georgia;
+  font-size: 35px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: var(--text-color);
+}
+
+.content-about__text {
+  font-size: 15px;
+  line-height: 160%;
+  color: var(--dark-xl-color);
 }
