@@ -165,7 +165,7 @@ body {
 
 .logo__subtitle {
   font-size: 13px;
-  line-height: calc(13 / 15 * 100%);
+  line-height: calc(15 / 13 * 100%);
   letter-spacing: 0.1em;
   color: #fff;
 }
@@ -194,6 +194,8 @@ body {
 .menu__link_active {
   color: #fafafa;
   border-bottom: 3px solid #f1cdb3;
+  cursor: default;
+  pointer-events: none;
 }
 
 .main {

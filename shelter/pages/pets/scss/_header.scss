@@ -1,0 +1,66 @@
+.header {
+  background-color: $bg-color;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 50;
+
+  &__container {
+    min-height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+  }
+
+  &__menu {
+  }
+}
+.logo {
+
+  &__title {
+    font-family: "Georgia";
+    font-size: 32px;
+    line-height: 110%;
+    letter-spacing: 0.06em;
+    color: $text-color;
+    margin: 0 0 10px 0;
+  }
+
+  &__subtitle {
+    font-size: 13px;
+    line-height: calc(15 / 13 * 100%);
+    letter-spacing: 0.1em;
+    color: $dark-3xl-color;
+  }
+}
+.menu {
+
+  &__list {
+    display: flex;
+  }
+
+  &__item {
+    margin: 0 0 0 35px;
+  }
+
+  &__link {
+    line-height: 160%;
+    color: $text-color;
+    transition: color 0.3s ease 0s;
+
+    &:hover {
+      color: $dark-3xl-color;
+    }
+
+    &_active {
+      color: $dark-3xl-color;
+      border-bottom: 3px solid $primary-color;
+      cursor: default;
+      pointer-events: none;
+    }
+  }
+}
