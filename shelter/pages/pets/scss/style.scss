@@ -2,6 +2,11 @@
 @import "_fonts";
 @import "_resetstyle";
 
+// Breakpoints--------------------------------
+$bp1: 1279.98;
+$bp2: 991.98;
+$bp3: 767.98;
+$bp4: 479.98;
 // Colors-------------------------------------
 $text-color: #545454;
 $bg-color: #fff;
@@ -25,6 +30,9 @@ $dark-m-color: #b2b2b2;
   max-width: 1230px;
   margin: 0 auto;
   padding: 0 15px;
+  @media (max-width: ($bp1 + px)) {
+    padding: 0 30px;
+  }
 }
 // Buttons-------------------------------------
 .button {
@@ -67,6 +75,9 @@ $dark-m-color: #b2b2b2;
 .our-friends {
   padding: 200px 0 100px;
   background-color: $light-l-color;
+  @media (max-width: ($bp1 + px)) {
+    padding: 200px 0 70px;
+  }
 
   &__container {
     & > *:not(:last-child) {
@@ -81,16 +92,31 @@ $dark-m-color: #b2b2b2;
     line-height: 130%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp1 + px)) {
+      &:not(:last-child) {
+        margin: 0 0 30px;
+      }
+    }
   }
 
   &__cards {
     display: flex;
     flex-wrap: wrap;
     gap: 30px 40px;
+    @media (max-width: ($bp1 + px)) {
+      &:not(:last-child) {
+        margin: 0 0 40px;
+      }
+      justify-content: center;
+    }
   }
 
   &__card {
     flex: 0 1 calc((100% - 40px * 3) / 4);
+    @media (max-width: ($bp1 + px)) {
+      flex: 0 1 calc((100% - 40px) / 2);
+      max-width: 270px;
+    }
   }
 
   &__pagination {

@@ -104,6 +104,12 @@ body {
   padding: 0 15px;
 }
 
+@media (max-width: 1279.98px) {
+  [class*="__container"] {
+    padding: 0 30px;
+  }
+}
+
 .button {
   display: inline-block;
   font-family: Georgia;
@@ -210,6 +216,12 @@ body {
   background-color: #f6f6f6;
 }
 
+@media (max-width: 1279.98px) {
+  .our-friends {
+    padding: 200px 0 70px;
+  }
+}
+
 .our-friends__container > *:not(:last-child) {
   text-align: center;
   margin: 0 0 45px;
@@ -223,6 +235,12 @@ body {
   color: #545454;
 }
 
+@media (max-width: 1279.98px) {
+  .our-friends__title:not(:last-child) {
+    margin: 0 0 30px;
+  }
+}
+
 .our-friends__cards {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -232,10 +250,30 @@ body {
   gap: 30px 40px;
 }
 
+@media (max-width: 1279.98px) {
+  .our-friends__cards {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .our-friends__cards:not(:last-child) {
+    margin: 0 0 40px;
+  }
+}
+
 .our-friends__card {
   -webkit-box-flex: 0;
       -ms-flex: 0 1 calc((100% - 40px * 3) / 4);
           flex: 0 1 calc((100% - 40px * 3) / 4);
+}
+
+@media (max-width: 1279.98px) {
+  .our-friends__card {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 1 calc((100% - 40px) / 2);
+            flex: 0 1 calc((100% - 40px) / 2);
+    max-width: 270px;
+  }
 }
 
 .card-our-friends {
@@ -375,6 +413,12 @@ body {
   background: url(../../../assets/images/noise_background2x.png), radial-gradient(110.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
 }
 
+@media (max-width: 1279.98px) {
+  .footer {
+    padding: 30px 0 0;
+  }
+}
+
 .footer__container {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -382,18 +426,41 @@ body {
   gap: 160px;
 }
 
+@media (max-width: 1279.98px) {
+  .footer__container {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 65px 60px;
+  }
+}
+
 .footer__contacts {
   padding: 16px 0 60px;
   max-width: 279px;
 }
 
-.footer__contacts.footer-block__link:not(:last-child) {
-  margin: 0 0 26px;
+@media (max-width: 1279.98px) {
+  .footer__contacts {
+    padding: 0;
+  }
 }
 
 .footer__locations {
   padding: 16px 0 60px;
   max-width: 313px;
+}
+
+.footer__locations > *:not(:last-child) {
+  margin: 0 0 33px;
+}
+
+@media (max-width: 1279.98px) {
+  .footer__locations {
+    padding: 0;
+  }
 }
 
 .footer__image img {
