@@ -48,24 +48,38 @@
   padding: 40px 0 0;
   background: #211F20;
   background: url(../../../assets/images/noise_background2x.png), radial-gradient(110.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+  @media (max-width: ($bp1 + px)) {
+    padding: 30px 0 0;
+  }
 
   &__container {
     display: flex;
     gap: 160px;
+    @media (max-width: ($bp1 + px)) {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 65px 60px;
+    }
   }
 
   &__contacts {
     padding: 16px 0 60px;
     max-width: 279px;
 
-    &.footer-block__link:not(:last-child) {
-      margin: 0 0 26px;
+    @media (max-width: ($bp1 + px)) {
+      padding: 0;
     }
   }
 
   &__locations {
     padding: 16px 0 60px;
     max-width: 313px;
+    & > *:not(:last-child) {
+      margin: 0 0 33px;
+    }
+    @media (max-width: ($bp1 + px)) {
+      padding: 0;
+    }
   }
 
   &__image {
