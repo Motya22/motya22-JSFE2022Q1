@@ -72,6 +72,10 @@ h6 {
   font-size: inherit;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 html,
 body {
   height: 100%;
@@ -575,6 +579,7 @@ body {
 }
 
 .card-content-donation__number:hover {
+  cursor: pointer;
   text-decoration: underline;
 }
 

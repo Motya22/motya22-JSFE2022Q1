@@ -412,6 +412,7 @@ $dark-m-color: #b2b2b2;
     color: $text-color;
 
     &:hover {
+      cursor: pointer;
       text-decoration: underline;
     }
   }
