@@ -1,0 +1,402 @@
+@font-face {
+  font-family: "Arial";
+  src: url("../../assets/fonts/ArialMT.woff2") format("woff2"), url("../../assets/fonts/ArialMT.woff") format("woff"), url("../../assets/fonts/ArialMT.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Arial";
+  src: url("../../assets/fonts/Arial-ItalicMT.woff2") format("woff2"), url("../../assets/fonts/Arial-ItalicMT.woff") format("woff"), url("../../assets/fonts/Arial-ItalicMT.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("../../assets/fonts/Georgia.woff2") format("woff2"), url("../../assets/fonts/Georgia.woff") format("woff"), url("../../assets/fonts/Georgia.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("../../assets/fonts/Georgia-Bold.woff2") format("woff2"), url("../../assets/fonts/Georgia-Bold.woff") format("woff"), url("../../assets/fonts/Georgia-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("../../assets/fonts/Georgia-Italic.woff2") format("woff2"), url("../../assets/fonts/Georgia-Italic.woff") format("woff"), url("../../assets/fonts/Georgia-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: inherit;
+  font-size: inherit;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  height: 100%;
+  line-height: 1;
+  font-family: Arial;
+  font-size: 15px;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+}
+
+.wrapper {
+  min-height: 100%;
+  overflow: hidden;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+[class*="__container"] {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.button {
+  display: inline-block;
+  font-family: Georgia;
+  font-size: 17px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: #292929;
+  background-color: transparent;
+  border: 2px solid #f1cdb3;
+  border-radius: 100px;
+  padding: 15px 45px;
+  -webkit-transition: background-color 0.3s ease 0s;
+  transition: background-color 0.3s ease 0s;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: #f1cdb3;
+}
+
+.button_beige {
+  border: none;
+  background-color: #f1cdb3;
+}
+
+.button_beige:hover {
+  background: #fddcc4;
+}
+
+.header {
+  background-color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 50;
+}
+
+.header__container {
+  min-height: 120px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.logo__title {
+  font-family: "Georgia";
+  font-size: 32px;
+  line-height: 110%;
+  letter-spacing: 0.06em;
+  color: #545454;
+  margin: 0 0 10px 0;
+}
+
+.logo__subtitle {
+  font-size: 13px;
+  line-height: calc(15 / 13 * 100%);
+  letter-spacing: 0.1em;
+  color: #292929;
+}
+
+.menu__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.menu__item {
+  margin: 0 0 0 35px;
+}
+
+.menu__link {
+  line-height: 160%;
+  color: #545454;
+  -webkit-transition: color 0.3s ease 0s;
+  transition: color 0.3s ease 0s;
+}
+
+.menu__link:hover {
+  color: #292929;
+}
+
+.menu__link_active {
+  color: #292929;
+  border-bottom: 3px solid #f1cdb3;
+  cursor: default;
+  pointer-events: none;
+}
+
+.main {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 1 auto;
+          flex: 1 1 auto;
+}
+
+.our-friends {
+  padding: 200px 0 100px;
+  background-color: #f6f6f6;
+}
+
+.our-friends__container > *:not(:last-child) {
+  text-align: center;
+  margin: 0 0 45px;
+}
+
+.our-friends__title {
+  font-family: Georgia;
+  font-size: 35px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: #545454;
+}
+
+.our-friends__cards {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 30px 40px;
+}
+
+.our-friends__card {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 1 calc((100% - 40px * 3) / 4);
+          flex: 0 1 calc((100% - 40px * 3) / 4);
+}
+
+.card-our-friends {
+  background-color: #fafafa;
+  border-radius: 9px;
+  -webkit-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+.card-our-friends:hover {
+  -webkit-box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
+          box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.card-our-friends:hover .card-our-friends__button {
+  background-color: #fddcc4;
+  border-color: #fddcc4;
+}
+
+.card-our-friends__image img {
+  width: 100%;
+}
+
+.card-our-friends__content {
+  padding: 30px 0;
+}
+
+.card-our-friends__content > *:not(:last-child) {
+  margin: 0 0 30px;
+}
+
+.card-our-friends__title {
+  font-family: Georgia;
+  font-size: 20px;
+  line-height: calc(23 / 20 * 100%);
+  letter-spacing: 0.06em;
+  color: #545454;
+}
+
+.pagination-our-friends {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 20px;
+}
+
+.pagination-our-friends__button {
+  height: 52px;
+  width: 52px;
+  padding: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  font-size: 20px;
+  line-height: 115%;
+}
+
+.pagination-our-friends__button.disabled {
+  pointer-events: none;
+  cursor: default;
+  color: #cdcdcd;
+  border-color: #cdcdcd;
+}
+
+.pagination-our-friends__button.active {
+  pointer-events: none;
+  cursor: default;
+  background-color: #f1cdb3;
+}
+
+.footer-block > *:not(:last-child) {
+  margin: 0 0 40px;
+}
+
+.footer-block__title {
+  font-family: Georgia;
+  font-size: 35px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: #fff;
+}
+
+.link-footer-block {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.link-footer-block:hover .link-footer-block__icon {
+  -webkit-transform: scale(1.1);
+          transform: scale(1.1);
+}
+
+.link-footer-block__icon {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 40px;
+          flex: 0 0 40px;
+  height: 32px;
+  margin: 0 20px 0 0;
+  -webkit-transition: -webkit-transform 0.3s ease 0s;
+  transition: -webkit-transform 0.3s ease 0s;
+  transition: transform 0.3s ease 0s;
+  transition: transform 0.3s ease 0s, -webkit-transform 0.3s ease 0s;
+}
+
+.link-footer-block__icon svg {
+  max-height: 100%;
+  max-width: 100%;
+  fill: #f1cdb3;
+}
+
+.link-footer-block__text {
+  font-family: Georgia;
+  font-size: 20px;
+  line-height: 115%;
+  letter-spacing: 0.06em;
+  color: #f1cdb3;
+}
+
+.footer {
+  padding: 40px 0 0;
+  background: #211F20;
+  background: url(../../../assets/images/noise_background2x.png), radial-gradient(110.67% 538.64% at 5.73% 50%, #513D2F 0%, #1A1A1C 100%);
+}
+
+.footer__container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 160px;
+}
+
+.footer__contacts {
+  padding: 16px 0 60px;
+  max-width: 279px;
+}
+
+.footer__contacts.footer-block__link:not(:last-child) {
+  margin: 0 0 26px;
+}
+
+.footer__locations {
+  padding: 16px 0 60px;
+  max-width: 313px;
+}
+
+.footer__image img {
+  max-width: 100%;
+  height: 100%;
+}
