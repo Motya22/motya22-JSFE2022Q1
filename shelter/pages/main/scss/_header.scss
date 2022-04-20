@@ -21,8 +21,27 @@
 
   &__menu {
   }
+
+  &__burger {
+    margin: 0 43px 0 0;
+  }
 }
 .logo {
+  @media (max-width: ($bp3 + px)) {
+    z-index: 5;
+    position: relative;
+    left: 0;
+    transition: left 0.3s ease 0s;
+    
+    &.open {
+      left: 15%;
+    }
+  }
+  @media (max-width: 374.98px) {
+    &.open {
+      left: 0;
+    }
+  }
 
   &__title {
     font-family: "Georgia";
@@ -41,19 +60,98 @@
   }
 }
 .menu {
+  @media (max-width: ($bp3 + px)) {
+    position: fixed;
+    top: 0;
+    left: -85%;
+    height: 100%;
+    width: 85%;
+    background-color: $dark-3xl-color;
+    padding: 120px 38px 38px;
+    transition: left 0.3s ease 0s;
+    overflow: auto;
+
+    &.open {
+      left: 15%;
+
+      &::before {
+        left: 0;
+      }
+      &::after {
+        left: 15%;
+      }
+    }
+    &::before {
+      content: "";
+      position: fixed;
+      width: 15%;
+      height: 100%;
+      background-color: rgba($dark-3xl-color, 0.6);
+      top: 0;
+      left: -15%;
+      transition: left 0.3s ease 0s;
+    }
+    &::after {
+      content: "";
+      position: fixed;
+      width: 85%;
+      height: 120px;
+      top: 0;
+      left: -85%;
+      background-color: $dark-3xl-color;
+      transition: left 0.3s ease 0s;
+    }
+  }
+  @media (max-width: ($bp3 + px)) and (orientation: portrait) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  @media (max-width: 374.98px) {
+    width: 100%;
+    left: -100%;
+
+    &.open {
+      left: 0;
+
+      &::after {
+        left: 0;
+      }
+    }
+    &::before {
+      display: none;
+    }
+    &::after {
+      width: 100%;
+      left: -100%;
+    }
+  }
 
   &__list {
     display: flex;
+    @media (max-width: ($bp3 + px)) {
+      flex-direction: column;
+      align-items: center;
+    }
   }
 
   &__item {
     margin: 0 0 0 35px;
+    @media (max-width: ($bp3 + px)) {
+      margin: 0 0 40px;
+      &:last-child {
+        margin: 0;
+      }
+    }
   }
 
   &__link {
     line-height: 160%;
     color: $dark-s-color;
     transition: color 0.3s ease 0s;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 32px;
+    }
 
     &:hover {
       color: $light-s-color;
@@ -67,3 +165,28 @@
     }
   }
 }
+.burger {
+  display: none;
+  @media (max-width: ($bp3 + px)) {
+    display: block;
+    cursor: pointer;
+    z-index: 5;
+    transition: transform 0.3s ease 0s;
+
+    &.open {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__line {
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: $primary-color;
+    transition: all 0.3s ease 0s;
+    &:nth-child(2) {
+      margin: 10px auto;
+    }
+  }
+}
+
