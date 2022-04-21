@@ -116,14 +116,14 @@ $dark-m-color: #b2b2b2;
     flex-wrap: wrap;
     gap: 30px 40px;
     @media (max-width: ($bp1 + px)) {
+      max-height: 1376.67px;
+      overflow: hidden;
       &:not(:last-child) {
         margin: 0 0 40px;
       }
       justify-content: center;
     }
     @media (max-width: ($bp3 + px)) {
-      max-height: 1376.67px;
-      overflow: hidden;
       &:not(:last-child) {
         margin: 0 0 42px;
       }

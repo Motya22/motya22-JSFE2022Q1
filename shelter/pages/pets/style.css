@@ -434,6 +434,8 @@ body.lock {
 
 @media (max-width: 1279.98px) {
   .our-friends__cards {
+    max-height: 1376.67px;
+    overflow: hidden;
     -webkit-box-pack: center;
         -ms-flex-pack: center;
             justify-content: center;
@@ -444,10 +446,6 @@ body.lock {
 }
 
 @media (max-width: 767.98px) {
-  .our-friends__cards {
-    max-height: 1376.67px;
-    overflow: hidden;
-  }
   .our-friends__cards:not(:last-child) {
     margin: 0 0 42px;
   }
