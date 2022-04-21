@@ -113,6 +113,10 @@ $dark-m-color: #b2b2b2;
       margin: 100px 0 0;
       max-width: 569px;
     }
+    @media (max-width: ($bp3 + px)) {
+      margin: 105px 0 0;
+      max-width: 260px;
+    }
 
     img {
       max-width: 100%;
@@ -130,12 +134,18 @@ $dark-m-color: #b2b2b2;
     display: flex;
     flex-direction: column;
   }
+  @media (max-width: ($bp3 + px)) {
+    text-align: center;
+  }
 
   &__title {
     font-family: Georgia;
     font-size: 44px;
     line-height: 130%;
     color: $bg-color;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+    }
   }
 
   &__text {
@@ -154,6 +164,9 @@ $dark-m-color: #b2b2b2;
 // About--------------------------------------
 .about {
   padding: 80px 0 100px;
+  @media (max-width: ($bp3 + px)) {
+    padding: 42px 0;
+  }
 
   &__container {
     display: flex;
@@ -169,6 +182,10 @@ $dark-m-color: #b2b2b2;
     @media (max-width: ($bp1 + px)) {
       margin: 80px 0 0;
     }
+    @media (max-width: ($bp3 + px)) {
+      max-width: 260px;
+      margin: 42px 0 0;
+    }
 
     img {
       max-width: 100%;
@@ -183,6 +200,12 @@ $dark-m-color: #b2b2b2;
   & > *:not(:last-child) {
     margin: 0 0 25px;
   }
+  @media (max-width: ($bp3 + px)) {
+    max-width: 270px;
+    & > p:first-of-type {
+      margin: 0 0 22px;
+    }
+  }
 
   &__title {
     font-family: Georgia;
@@ -193,23 +216,38 @@ $dark-m-color: #b2b2b2;
     @media (max-width: ($bp1 + px)) {
       max-width: 370px;
     }
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+      text-align: center;
+    }
   }
 
   &__text {
     font-size: 15px;
     line-height: 160%;
     color: $dark-xl-color;
+    @media (max-width: ($bp3 + px)) {
+      text-align: justify;
+    }
   }
 }
 // Our-friends--------------------------------
 .our-friends {
   background-color: $light-l-color;
   padding: 80px 0 100px;
+  @media (max-width: ($bp3 + px)) {
+    padding: 42px 0;
+  }
 
   &__container {
     text-align: center;
     & > *:not(:last-child) {
       margin: 0 0 60px;
+    }
+    @media (max-width: ($bp3 + px)) {
+      & > *:not(:last-child) {
+        margin: 0 0 42px;
+      }
     }
   }
 
@@ -219,6 +257,9 @@ $dark-m-color: #b2b2b2;
     line-height: 130%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+    }
   }
 
   &__slider {
@@ -231,6 +272,15 @@ $dark-m-color: #b2b2b2;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  @media (max-width: ($bp3 + px)) {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 270px;
+    
+    &:not(:last-child) {
+      margin: 0 auto 42px;
+    }
+  }
 
   &__button {
     height: 52px;
@@ -268,6 +318,10 @@ $dark-m-color: #b2b2b2;
       margin: 0;
       overflow: hidden;
       gap: 40px;
+    }
+    @media (max-width: ($bp3 + px)) {
+      order: -1;
+      margin: 0 0 20px;
     }
   }
 
@@ -335,6 +389,9 @@ $dark-m-color: #b2b2b2;
 // Help---------------------------------------
 .help {
   padding: 80px 0 100px;
+  @media (max-width: ($bp3 + px)) {
+    padding: 42px 0;
+  }
 
   &__container {
     text-align: center;
@@ -347,6 +404,10 @@ $dark-m-color: #b2b2b2;
     letter-spacing: 0.06em;
     color: $text-color;
     margin: 0 0 60px;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+      margin: 0 0 42px;
+    }
   }
 
   &__row {
@@ -357,6 +418,13 @@ $dark-m-color: #b2b2b2;
     @media (max-width: ($bp1 + px)) {
       gap: 0 60px;
     }
+    @media (max-width: ($bp3 + px)) {
+      margin: 0 0 -30px;
+      gap: 0 30px;
+    }
+    @media (max-width: 375px) {
+      justify-content: flex-start;
+    }
   }
 
   &__column {
@@ -364,6 +432,10 @@ $dark-m-color: #b2b2b2;
     padding: 0 0 55px;
     @media (max-width: ($bp1 + px)) {
       min-width: 170px;
+    }
+    @media (max-width: ($bp3 + px)) {
+      padding: 0 0 30px;
+      min-width: 130px;
     }
   }
 
@@ -379,6 +451,11 @@ $dark-m-color: #b2b2b2;
     height: 60px;
     width: 60px;
     margin: 0 0 30px;
+    @media (max-width: ($bp3 + px)) {
+      height: 50px;
+      width: 50px;
+      margin: 0 0 20px;
+    }
 
     svg {
       max-height: 100%;
@@ -393,12 +470,19 @@ $dark-m-color: #b2b2b2;
     line-height: 115%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 15px;
+      line-height: 110%;
+    }
   }
 }
 // Donation--------------------------------
 .donation {
   background-color: $light-l-color;
   padding: 80px 0 100px;
+  @media (max-width: ($bp3 + px)) {
+    padding: 42px 0;
+  }
 
   &__container {
     display: flex;
@@ -414,6 +498,10 @@ $dark-m-color: #b2b2b2;
     @media (max-width: ($bp1 + px)) {
       margin: 60px 0 0;
     }
+    @media (max-width: ($bp3 + px)) {
+      max-width: 260px;
+      margin: 42px 0 0;
+    }
 
     img {
       max-width: 100%;
@@ -428,6 +516,10 @@ $dark-m-color: #b2b2b2;
   & > *:not(:last-child) {
     margin: 0 0 20px;
   }
+  @media (max-width: ($bp3 + px)) {
+    max-width: 281px;
+    text-align: center;
+  }
 
   &__title {
     font-family: Georgia;
@@ -435,6 +527,9 @@ $dark-m-color: #b2b2b2;
     line-height: 130%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+    }
   }
 
   &__subtitle {
@@ -443,6 +538,10 @@ $dark-m-color: #b2b2b2;
     line-height: 110%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp3 + px)) {
+      line-height: 160%;
+      letter-spacing: normal;
+    }
   }
 
   &__card {
@@ -453,6 +552,9 @@ $dark-m-color: #b2b2b2;
     font-size: 12px;
     line-height: 150%;
     color: $dark-m-color;
+    @media (max-width: ($bp3 + px)) {
+      text-align: justify;
+    }
   }
 }
 .card-content-donation {
@@ -483,6 +585,10 @@ $dark-m-color: #b2b2b2;
     line-height: 115%;
     letter-spacing: 0.06em;
     color: $text-color;
+    @media (max-width: ($bp1 + px)) {
+      font-size: 15px;
+      line-height: 110%;
+    }
 
     &:hover {
       cursor: pointer;

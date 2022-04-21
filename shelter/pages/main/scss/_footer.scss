@@ -3,6 +3,9 @@
   & > *:not(:last-child) {
     margin: 0 0 40px;
   }
+  @media (max-width: ($bp3 + px)) {
+    text-align: center;
+  }
 
   &__title {
     font-family: Georgia;
@@ -10,6 +13,13 @@
     line-height: 130%;
     letter-spacing: 0.06em;
     color: $bg-color;
+    @media (max-width: ($bp3 + px)) {
+      &:not(:last-child) {
+        margin: 0 auto 40px;
+      }
+      font-size: 25px;
+      max-width: 278px;
+    }
   }
 
   &__link {
@@ -20,6 +30,9 @@
   align-items: center;
   &:hover &__icon {
     transform: scale(1.1);
+  }
+  @media (max-width: ($bp3 + px)) {
+    justify-content: center;
   }
 
   &__icon {
@@ -60,6 +73,9 @@
       justify-content: center;
       gap: 65px 60px;
     }
+    @media (max-width: ($bp3 + px)) {
+      gap: 40px 60px;
+    }
   }
 
   &__contacts {
@@ -79,9 +95,25 @@
     @media (max-width: ($bp1 + px)) {
       padding: 0;
     }
+    @media (max-width: ($bp3 + px)) {
+      & .link-footer-block__icon {
+        flex: 0 0 21.85px;
+      }
+      & .link-footer-block {
+        justify-content: flex-start;
+      }
+    }
+    @media (max-width: 655px) {
+      & > *:not(:last-child) {
+        margin: 0 auto 40px;
+      }
+    }
   }
 
   &__image {
+    @media (max-width: ($bp3 + px)) {
+      max-width: 260px;
+    }
 
     img {
       max-width: 100%;

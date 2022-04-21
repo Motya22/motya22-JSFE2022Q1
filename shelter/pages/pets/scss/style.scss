@@ -33,6 +33,9 @@ $dark-m-color: #b2b2b2;
   @media (max-width: ($bp1 + px)) {
     padding: 0 30px;
   }
+  @media (max-width: ($bp3 + px)) {
+    padding: 0 10px;
+  }
 }
 // Buttons-------------------------------------
 .button {
@@ -78,6 +81,9 @@ $dark-m-color: #b2b2b2;
   @media (max-width: ($bp1 + px)) {
     padding: 200px 0 70px;
   }
+  @media (max-width: ($bp3 + px)) {
+    padding: 162px 0 42px;
+  }
 
   &__container {
     & > *:not(:last-child) {
@@ -97,6 +103,12 @@ $dark-m-color: #b2b2b2;
         margin: 0 0 30px;
       }
     }
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+      &:not(:last-child) {
+        margin: 0 0 42px;
+      }
+    }
   }
 
   &__cards {
@@ -109,6 +121,13 @@ $dark-m-color: #b2b2b2;
       }
       justify-content: center;
     }
+    @media (max-width: ($bp3 + px)) {
+      max-height: 1376.67px;
+      overflow: hidden;
+      &:not(:last-child) {
+        margin: 0 0 42px;
+      }
+    }
   }
 
   &__card {
@@ -116,6 +135,9 @@ $dark-m-color: #b2b2b2;
     @media (max-width: ($bp1 + px)) {
       flex: 0 1 calc((100% - 40px) / 2);
       max-width: 270px;
+    }
+    @media (max-width: ($bp3 + px)) {
+      flex: 0 0 100%;
     }
   }
 
@@ -165,6 +187,9 @@ $dark-m-color: #b2b2b2;
   display: flex;
   justify-content: center;
   gap: 20px;
+  @media (max-width: ($bp3 + px)) {
+    gap: 10px;
+  }
 
   &__button {
     height: 52px;

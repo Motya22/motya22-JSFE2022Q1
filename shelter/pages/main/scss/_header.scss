@@ -63,22 +63,22 @@
   @media (max-width: ($bp3 + px)) {
     position: fixed;
     top: 0;
-    left: -85%;
+    right: -85%;
     height: 100%;
     width: 85%;
     background-color: $dark-3xl-color;
     padding: 120px 38px 38px;
-    transition: left 0.3s ease 0s;
+    transition: right 0.3s ease 0s;
     overflow: auto;
 
     &.open {
-      left: 15%;
+      right: 0;
 
       &::before {
-        left: 0;
+        right: 85%;
       }
       &::after {
-        left: 15%;
+        right: 0;
       }
     }
     &::before {
@@ -88,8 +88,8 @@
       height: 100%;
       background-color: rgba($dark-3xl-color, 0.6);
       top: 0;
-      left: -15%;
-      transition: left 0.3s ease 0s;
+      right: -15%;
+      transition: right 0.3s ease 0s;
     }
     &::after {
       content: "";
@@ -97,9 +97,9 @@
       width: 85%;
       height: 120px;
       top: 0;
-      left: -85%;
+      right: -85%;
       background-color: $dark-3xl-color;
-      transition: left 0.3s ease 0s;
+      transition: right 0.3s ease 0s;
     }
   }
   @media (max-width: ($bp3 + px)) and (orientation: portrait) {
@@ -109,21 +109,14 @@
   }
   @media (max-width: 374.98px) {
     width: 100%;
-    left: -100%;
+    right: -100%;
 
-    &.open {
-      left: 0;
-
-      &::after {
-        left: 0;
-      }
-    }
     &::before {
       display: none;
     }
     &::after {
       width: 100%;
-      left: -100%;
+      right: -100%;
     }
   }
 
@@ -189,4 +182,3 @@
     }
   }
 }
-
