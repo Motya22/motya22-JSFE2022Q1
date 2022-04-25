@@ -11,7 +11,8 @@ const toggleMenu = () => {
   document.body.classList.toggle('lock');
 };
 const closeMenu = (e) => {
-  if (e.target.classList.contains('menu__link')) {
+  // or if current X position < 0 relative to the menu, i.e. click on the dark area
+  if (e.target.classList.contains('menu__link') || e.offsetX < 0) {
     burger.classList.remove('open');
     menu.classList.remove('open');
     logo.classList.remove('open');
@@ -20,4 +21,4 @@ const closeMenu = (e) => {
 }
 
 burger.addEventListener('click', toggleMenu);
-menuList.addEventListener('click', closeMenu);
+menu.addEventListener('click', closeMenu);
