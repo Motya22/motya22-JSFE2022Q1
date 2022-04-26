@@ -7,6 +7,49 @@ $bp1: 1279.98;
 $bp2: 991.98;
 $bp3: 767.98;
 $bp4: 479.98;
+// Animation
+@keyframes right-move {
+  from {
+    left: -990px;
+  }
+  to {
+    left: -1980px;
+  }
+}
+@keyframes left-move {
+  from {
+    left: -990px;
+  }
+  to {
+    left: 0px;
+  }
+}
+@media (max-width: ($bp1 + px)) {
+  @keyframes right-move {
+    from {
+      left: -890px;
+    }
+    to {
+      left: -1780px;
+    }
+  }
+  @keyframes left-move {
+    from {
+      left: -890px;
+    }
+    to {
+      left: 0px;
+    }
+  }
+}
+.transition-right {
+  animation-name: right-move;
+  animation-duration: 3s;
+}
+.transition-left {
+  animation-name: left-move;
+  animation-duration: 3s;
+}
 // Colors-------------------------------------
 $text-color: #545454;
 $bg-color: #fff;
@@ -310,31 +353,47 @@ $dark-m-color: #b2b2b2;
   &__button_left {
   }
 
-  &__slides {
-    display: flex;
-    margin: 0 -45px;
+  &__wrapper {
+    width: calc((270px * 3) + (90px * 2));
+    overflow: hidden;
     @media (max-width: ($bp1 + px)) {
-      max-width: 580px;
-      margin: 0;
-      overflow: hidden;
-      gap: 40px;
+      width: calc((270px * 2) + 40px);
     }
+
     @media (max-width: ($bp3 + px)) {
       order: -1;
       margin: 0 0 20px;
     }
   }
 
-  &__column {
-    flex: 0 1 33.333%;
-    padding: 0 45px;
+  &__slides {
+    display: flex;
+    position: relative;
+    left: -990px;
     @media (max-width: ($bp1 + px)) {
-      flex: 0 0 270px;
-      padding: 0;
+      left: -890px;
+    }
+  }
+
+  &__slide {
+    display: flex;
+    gap: 90px;
+    @media (max-width: ($bp1 + px)) {
+      gap: 40px;
+    }
+
+    &_left {
+    }
+
+    &_active {
+    }
+
+    &_right {
     }
   }
 
   &__card {
+    width: 270px;
   }
 
   &__button_right {
@@ -366,7 +425,7 @@ $dark-m-color: #b2b2b2;
   }
 
   &__content {
-    padding: 30px 41.5px;
+    padding: 30px 38.5px;
     & > *:not(:last-child) {
       margin: 0 0 30px;
     }

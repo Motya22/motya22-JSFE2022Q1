@@ -22,3 +22,77 @@ const closeMenu = (e) => {
 
 burger.addEventListener('click', toggleMenu);
 menu.addEventListener('click', closeMenu);
+
+//Get pets data
+const fetchPets = async () => {
+  const response = await fetch('../../assets/pets.json');
+  const petsData = await response.json();
+
+  return petsData;
+};
+// fetchPets().then((petsData) => console.log(petsData));
+// Slider
+const leftButton = document.querySelector('.slider-our-friends__button_left');
+const rightButton = document.querySelector('.slider-our-friends__button_right');
+const slider = document.querySelector('.slider-our-friends__slides');
+const leftCards = document.querySelector('.slider-our-friends__slide_left');
+const activeCards = document.querySelector('.slider-our-friends__slide_active');
+const rightCards = document.querySelector('.slider-our-friends__slide_right');
+
+const leftMove = () => {
+  slider.classList.add('transition-left');
+  leftButton.classList.add('disabled');
+  rightButton.classList.add('disabled');
+};
+const rightMove = () => {
+  slider.classList.add('transition-right');
+  rightButton.classList.add('disabled');
+  leftButton.classList.add('disabled');
+};
+const createCardTemplate = ({ id, img, name }) => {
+  const card = document.createElement('article');
+  card.classList.add('slider-our-friends__card', 'card-slider-our-friends');
+  card.setAttribute('id', id);
+  card.innerHTML = `
+  <div class="card-slider-our-friends__image">
+    <img src=${img} alt="Pet${id}">
+  </div>
+  <div class="card-slider-our-friends__content">
+    <div class="card-slider-our-friends__title">${name}</div>
+    <button class="card-slider-our-friends__button button">Learn more</button>
+  </div>`;
+
+  return card;
+};
+
+leftButton.addEventListener('click', leftMove);
+rightButton.addEventListener('click', rightMove);
+slider.addEventListener('animationend', (animationEvent) => {
+  let changeableCards;
+
+  if (animationEvent.animationName === 'left-move') {
+    slider.classList.remove('transition-left');
+    activeCards.innerHTML = leftCards.innerHTML;
+    changeableCards = leftCards;
+  } else {
+    slider.classList.remove('transition-right');
+    activeCards.innerHTML = rightCards.innerHTML;
+    changeableCards = rightCards;
+  }
+
+  const activeCardsIds = [...activeCards.querySelectorAll('article[id]')].map((card) => card.id);
+
+  fetchPets().then((petsData) => {
+    const petsWithoutActiveIds = petsData.filter((petData) => activeCardsIds.every((id) => id !== petData.id));
+    
+    changeableCards.innerHTML = '';
+
+    for (let i = 0; i < 3; i++) {
+      const card = createCardTemplate(petsWithoutActiveIds[i]);
+      changeableCards.append(card);
+    }
+  });
+  
+  leftButton.classList.remove('disabled');
+  rightButton.classList.remove('disabled');
+})
