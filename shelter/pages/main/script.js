@@ -51,7 +51,7 @@ const rightMove = () => {
 };
 const createCardTemplate = ({ id, img, name }) => {
   const card = document.createElement('article');
-  card.classList.add('slider-our-friends__card', 'card-slider-our-friends');
+  card.classList.add('slider-our-friends__card', 'card-slider-our-friends', 'modal-link');
   card.setAttribute('id', id);
   card.innerHTML = `
   <div class="card-slider-our-friends__image">
@@ -98,6 +98,7 @@ slider.addEventListener('animationend', (animationEvent) => {
 })
 // Modal
 const modal = document.querySelector('.modal');
+const modalLinks = document.querySelectorAll('.modal-link');
 const modalWindow = document.querySelector('.modal__window');
 
 const openModal = () => {
@@ -136,24 +137,29 @@ const createPetTemplate = (petData) => {
   return fragment;
 };
 
+if (modalLinks.length > 0) {
+  modalLinks.forEach((modalLink) => {
+    modalLink.addEventListener('click', (e) => {
+      if (e.target.closest('.card-slider-our-friends')) {
+        const currentCard = e.target.closest('.card-slider-our-friends');
+
+        fetchPets().then((petsData) => {
+          const currentPetData = petsData.find((petData) => petData.id === currentCard.id);
+          const petTemplate = createPetTemplate(currentPetData);
+
+          modalWindow.innerHTML = '';
+
+          modalWindow.innerHTML = petTemplate.innerHTML;
+        });
+
+        openModal();
+      }
+    });
+  })
+}
+
 modal.addEventListener('click', (e) => {
   if(!e.target.closest('.modal__window') || e.target.closest('.modal__close-button')) {
     closeModal();
-  }
-});
-activeCards.addEventListener('click', (e) => {
-  if (e.target.closest('.card-slider-our-friends')) {
-    const currentCard = e.target.closest('.card-slider-our-friends');
-
-    fetchPets().then((petsData) => {
-      const currentPetData = petsData.find((petData) => petData.id === currentCard.id);
-      const petTemplate = createPetTemplate(currentPetData);
-
-      modalWindow.innerHTML = '';
-
-      modalWindow.innerHTML = petTemplate.innerHTML;
-    });
-
-    openModal();
   }
 });
