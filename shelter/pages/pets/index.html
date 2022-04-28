@@ -43,8 +43,8 @@
       <section class="main__our-friends our-friends">
         <div class="our-friends__container">
           <h3 class="our-friends__title">Our friends who <br> are looking for a house</h3>
-          <div class="our-friends__cards">
-            <article class="our-friends__card card-our-friends">
+          <div class="our-friends__cards modal-link">
+            <article class="our-friends__card card-our-friends" id="1">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/01.png" alt="Pet1">
               </div>
@@ -53,7 +53,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="2">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/02.png" alt="Pet2">
               </div>
@@ -62,7 +62,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="3">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/03.png" alt="Pet3">
               </div>
@@ -71,7 +71,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="4">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/04.png" alt="Pet4">
               </div>
@@ -80,7 +80,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="5">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/05.png" alt="Pet5">
               </div>
@@ -89,7 +89,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="6">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/06.png" alt="Pet6">
               </div>
@@ -98,7 +98,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="7">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/07.png" alt="Pet7">
               </div>
@@ -107,7 +107,7 @@
                 <button class="card-our-friends__button button">Learn more</button>
               </div>
             </article>
-            <article class="our-friends__card card-our-friends">
+            <article class="our-friends__card card-our-friends" id="8">
               <div class="card-our-friends__image">
                 <img src="../../assets/images/our-friends/08.png" alt="Pet8">
               </div>
@@ -118,11 +118,11 @@
             </article>
           </div>
           <div class="our-friends__pagination pagination-our-friends">
-            <button class="pagination-our-friends__button button disabled"><<</button>
-            <button class="pagination-our-friends__button button disabled"><</button>
+            <button class="pagination-our-friends__button button disabled">&lt;&lt;</button>
+            <button class="pagination-our-friends__button button disabled">&lt;</button>
             <button class="pagination-our-friends__button button active">1</button>
-            <button class="pagination-our-friends__button button">></button>
-            <button class="pagination-our-friends__button button">>></button>
+            <button class="pagination-our-friends__button button">&gt;</button>
+            <button class="pagination-our-friends__button button">&gt;&gt;</button>
           </div>
         </div>
       </section>
@@ -172,6 +172,34 @@
         </div>
       </div>
     </footer>
+  </div>
+
+  <div class="modal">
+    <div class="modal__body">
+      <div class="modal__window">
+        <button class="modal__close-button button">
+          <svg>
+            <use xlink:href="../../assets/icons/sprite.svg#modal-close-button"></use>
+          </svg>
+        </button>
+        <div class="modal__image">
+          <img src="../../assets/images/our-friends/02.png" alt="Pet2">
+        </div>
+        <div class="modal__content content-modal">
+          <div class="content-modal__title">Jennifer</div>
+          <div class="content-modal__subtitle">Dog - Labrador</div>
+          <p class="content-modal__text">
+            Jennifer is a sweet 2 months old Labrador that is patiently waiting to find a new forever home. This girl really enjoys being able to go outside to run and play, but won't hesitate to play up a storm in the house if she has all of her favorite toys.
+          </p>
+          <ul class="content-modal__list">
+            <li><span>Age: </span>2 months</li>
+            <li><span>Inoculations: </span>none</li>
+            <li><span>Diseases: </span>none</li>
+            <li><span>Parasites: </span>none</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script src="./script.js"></script>
