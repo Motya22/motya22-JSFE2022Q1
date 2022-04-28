@@ -30,7 +30,6 @@ const fetchPets = async () => {
 
   return petsData;
 };
-// fetchPets().then((petsData) => console.log(petsData));
 // Slider
 const leftButton = document.querySelector('.slider-our-friends__button_left');
 const rightButton = document.querySelector('.slider-our-friends__button_right');
