@@ -1,0 +1,181 @@
+.header {
+  background-color: $bg-color;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 50;
+
+  &__container {
+    min-height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__logo {
+  }
+
+  &__menu {
+  }
+
+  &__burger {
+    margin: 0 43px 0 0;
+  }
+}
+.logo {
+  @media (max-width: ($bp3 + px)) {
+    z-index: 5;
+    position: relative;
+    left: 0;
+    transition: left 0.3s ease 0s;
+    
+    &.open {
+      left: 15%;
+    }
+  }
+  @media (max-width: 374.98px) {
+    &.open {
+      left: 0;
+    }
+  }
+
+  &__title {
+    font-family: "Georgia";
+    font-size: 32px;
+    line-height: 110%;
+    letter-spacing: 0.06em;
+    color: $text-color;
+    margin: 0 0 10px 0;
+  }
+
+  &__subtitle {
+    font-size: 13px;
+    line-height: calc(15 / 13 * 100%);
+    letter-spacing: 0.1em;
+    color: $dark-3xl-color;
+  }
+}
+.menu {
+  @media (max-width: ($bp3 + px)) {
+    position: fixed;
+    top: 0;
+    right: -85%;
+    height: 100%;
+    width: 85%;
+    background-color: $bg-color;
+    padding: 120px 38px 38px;
+    transition: right 0.3s ease 0s;
+    overflow: auto;
+
+    &.open {
+      right: 0;
+
+      &::before {
+        right: 85%;
+      }
+      &::after {
+        right: 0;
+      }
+    }
+    &::before {
+      content: "";
+      position: fixed;
+      width: 15%;
+      height: 100%;
+      background-color: rgba($dark-3xl-color, 0.6);
+      top: 0;
+      right: -15%;
+      transition: right 0.3s ease 0s;
+    }
+    &::after {
+      content: "";
+      position: fixed;
+      width: 85%;
+      height: 120px;
+      top: 0;
+      right: -85%;
+      background-color: $bg-color;
+      transition: right 0.3s ease 0s;
+    }
+  }
+  @media (max-width: ($bp3 + px)) and (orientation: portrait) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  @media (max-width: 374.98px) {
+    width: 100%;
+    right: -100%;
+
+    &::before {
+      display: none;
+    }
+    &::after {
+      width: 100%;
+      right: -100%;
+    }
+  }
+
+  &__list {
+    display: flex;
+    @media (max-width: ($bp3 + px)) {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  &__item {
+    margin: 0 0 0 35px;
+    @media (max-width: ($bp3 + px)) {
+      margin: 0 0 40px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+
+  &__link {
+    line-height: 160%;
+    color: $text-color;
+    transition: color 0.3s ease 0s;
+    @media (max-width: ($bp3 + px)) {
+      font-size: 32px;
+    }
+
+    &:hover {
+      color: $dark-3xl-color;
+    }
+
+    &_active {
+      color: $dark-3xl-color;
+      border-bottom: 3px solid $primary-color;
+      cursor: default;
+      pointer-events: none;
+    }
+  }
+}
+.burger {
+  display: none;
+  @media (max-width: ($bp3 + px)) {
+    display: block;
+    cursor: pointer;
+    z-index: 5;
+    transition: transform 0.3s ease 0s;
+
+    &.open {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__line {
+    display: block;
+    width: 30px;
+    height: 2px;
+    background-color: #000;
+    transition: all 0.3s ease 0s;
+    &:nth-child(2) {
+      margin: 10px auto;
+    }
+  }
+}

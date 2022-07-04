@@ -1,0 +1,219 @@
+@import "_mixins";
+@import "_fonts";
+@import "_resetstyle";
+
+// Breakpoints--------------------------------
+$bp1: 1279.98;
+$bp2: 991.98;
+$bp3: 767.98;
+$bp4: 479.98;
+// Colors-------------------------------------
+$text-color: #545454;
+$bg-color: #fff;
+$primary-color: #f1cdb3;
+$primary-light-color: #fddcc4;
+$dark-s-color: #cdcdcd;
+$light-s-color: #fafafa;
+$dark-3xl-color: #292929;
+$dark-xl-color: #4c4c4c;
+$light-l-color: #f6f6f6;
+$dark-m-color: #b2b2b2;
+// Wrapper------------------------------------
+.wrapper {
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+// Container----------------------------------
+[class*="__container"] {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+  @media (max-width: ($bp1 + px)) {
+    padding: 0 30px;
+  }
+  @media (max-width: ($bp3 + px)) {
+    padding: 0 10px;
+  }
+}
+// Buttons-------------------------------------
+.button {
+  display: inline-block;
+  font-family: Georgia;
+  font-size: 17px;
+  line-height: 130%;
+  letter-spacing: 0.06em;
+  color: $dark-3xl-color;
+  background-color: transparent;
+  border: 2px solid $primary-color;
+  border-radius: 100px;
+  padding: 15px 45px;
+  transition: background-color 0.3s ease 0s;
+
+  &:hover {
+    cursor: pointer;
+    background-color: $primary-color;
+  }
+
+  &_beige {
+    border: none;
+    background-color: $primary-color;
+
+    &:hover {
+      background: $primary-light-color;
+    }
+  }
+}
+// Header-------------------------------------
+@import '_header';
+// Main---------------------------------------
+.main {
+  flex: 1 1 auto;
+
+  &__our-friends {
+  }
+}
+// Our-friends--------------------------------
+.our-friends {
+  padding: 200px 0 100px;
+  background-color: $light-l-color;
+  @media (max-width: ($bp1 + px)) {
+    padding: 200px 0 70px;
+  }
+  @media (max-width: ($bp3 + px)) {
+    padding: 162px 0 42px;
+  }
+
+  &__container {
+    & > *:not(:last-child) {
+      text-align: center;
+      margin: 0 0 45px;
+    }
+  }
+
+  &__title {
+    font-family: Georgia;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: 0.06em;
+    color: $text-color;
+    @media (max-width: ($bp1 + px)) {
+      &:not(:last-child) {
+        margin: 0 0 30px;
+      }
+    }
+    @media (max-width: ($bp3 + px)) {
+      font-size: 25px;
+      &:not(:last-child) {
+        margin: 0 0 42px;
+      }
+    }
+  }
+
+  &__cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 40px;
+    @media (max-width: ($bp1 + px)) {
+      max-height: 1376.67px;
+      overflow: hidden;
+      &:not(:last-child) {
+        margin: 0 0 40px;
+      }
+      justify-content: center;
+    }
+    @media (max-width: ($bp3 + px)) {
+      &:not(:last-child) {
+        margin: 0 0 42px;
+      }
+    }
+  }
+
+  &__card {
+    flex: 0 1 calc((100% - 40px * 3) / 4);
+    @media (max-width: ($bp1 + px)) {
+      flex: 0 1 calc((100% - 40px) / 2);
+      max-width: 270px;
+    }
+    @media (max-width: ($bp3 + px)) {
+      flex: 0 0 100%;
+    }
+  }
+
+  &__pagination {
+  }
+}
+.card-our-friends {
+  background-color: $light-s-color;
+  border-radius: 9px;
+  transition: all 0.3s ease 0s;
+  &:hover {
+    box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
+    background-color: $bg-color;
+    cursor: pointer;
+  }
+  &:hover &__button {
+    background-color: $primary-light-color;
+    border-color: $primary-light-color;
+  }
+
+  &__image {
+
+    img {
+      width: 100%;
+    }
+  }
+
+  &__content {
+    padding: 30px 0;
+    & > *:not(:last-child) {
+      margin: 0 0 30px;
+    }
+  }
+
+  &__title {
+    font-family: Georgia;
+    font-size: 20px;
+    line-height: calc(23 / 20 * 100%);
+    letter-spacing: 0.06em;
+    color: $text-color;
+  }
+
+  &__button {
+  }
+}
+.pagination-our-friends {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  @media (max-width: ($bp3 + px)) {
+    gap: 10px;
+  }
+
+  &__button {
+    height: 52px;
+    width: 52px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    line-height: 115%;
+  }
+  &__button.disabled {
+    pointer-events: none;
+    cursor: default;
+    color: $dark-s-color;
+    border-color: $dark-s-color;
+  }
+  &__button.active {
+    pointer-events: none;
+    cursor: default;
+    background-color: $primary-color;
+  }
+}
+// Footer-------------------------------------
+@import "_footer";
+// Modal--------------------------------------
+@import "_modal";
