@@ -12,3 +12,15 @@ export interface INews {
     description: string;
     url: string;
 }
+
+export type Status = 'ok' | 'error';
+
+export interface INewsData {
+    status: Status;
+    articles: INews[];
+}
+
+export interface ISourcesData {
+    status: Status;
+    sources: ISource[];
+}
