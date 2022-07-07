@@ -24,3 +24,7 @@ export interface ISourcesData {
     status: Status;
     sources: ISource[];
 }
+
+export type Options = { [key: string]: string };
+
+export type Callback<T> = (data?: T) => void;
