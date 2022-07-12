@@ -1,0 +1,42 @@
+.footer {
+  background-color: $secondary-color;
+
+  &__container {
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    @media (max-width: 425px) {
+      min-height: 50px;
+    }
+  }
+
+  &__body {
+  }
+
+  &__date {
+  }
+
+  &__link {
+    color: inherit;
+    transition: color 0.3s ease 0s;
+
+    &_github {
+    }
+
+    &_github:hover {
+      color: $primary-color;
+    }
+
+    &_course {
+      background-color: $secondary-color;
+      width: 100px;
+      transition: transform 0.3s ease 0s;
+    }
+
+    &_course:hover {
+      transform: scale(1.1);
+    }
+  }
+}

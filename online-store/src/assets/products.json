@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 11",
+    "quantity": 12,
+    "releaseYear": 2018,
+    "urlToImage": ".//",
+    "manufacturer": "Apple",
+    "color": "white",
+    "camerasNum": 3,
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 12",
+    "quantity": 2,
+    "releaseYear": 2010,
+    "urlToImage": ".//",
+    "manufacturer": "Apple",
+    "color": "yellow",
+    "camerasNum": 3,
+    "popular": false
+  },
+  {
+    "id": 3,
+    "name": "Apple iPhone 13",
+    "quantity": 10,
+    "releaseYear": 2009,
+    "urlToImage": ".//",
+    "manufacturer": "Apple",
+    "color": "red",
+    "camerasNum": 3,
+    "popular": false
+  },
+  {
+    "id": 4,
+    "name": "Apple iPhone SE",
+    "quantity": 7,
+    "releaseYear": 2004,
+    "urlToImage": ".//",
+    "manufacturer": "Apple",
+    "color": "white",
+    "camerasNum": 1,
+    "popular": false
+  },
+  {
+    "id": 5,
+    "name": "Samsung Galaxy A03",
+    "quantity": 5,
+    "releaseYear": 2000,
+    "urlToImage": ".//",
+    "manufacturer": "Samsung",
+    "color": "red",
+    "camerasNum": 2,
+    "popular": false
+  },
+  {
+    "id": 6,
+    "name": "Samsung Galaxy S20",
+    "quantity": 3,
+    "releaseYear": 2022,
+    "urlToImage": ".//",
+    "manufacturer": "Samsung",
+    "color": "yellow",
+    "camerasNum": 1,
+    "popular": false
+  },
+  {
+    "id": 7,
+    "name": "Samsung Galaxy S21",
+    "quantity": 2,
+    "releaseYear": 2019,
+    "urlToImage": ".//",
+    "manufacturer": "Samsung",
+    "color": "white",
+    "camerasNum": 3,
+    "popular": false
+  },
+  {
+    "id": 8,
+    "name": "Xiaomi Poco M4 pro",
+    "quantity": 1,
+    "releaseYear": 2014,
+    "urlToImage": ".//",
+    "manufacturer": "Xiaomi",
+    "color": "yellow",
+    "camerasNum": 2,
+    "popular": false
+  },
+  {
+    "id": 9,
+    "name": "Xiaomi Redmi 9C 3/64gb",
+    "quantity": 6,
+    "releaseYear": 2010,
+    "urlToImage": ".//",
+    "manufacturer": "Xiaomi",
+    "color": "red",
+    "camerasNum": 2,
+    "popular": false
+  },
+  {
+    "id": 10,
+    "name": "Xiaomi Redmi Note 11",
+    "quantity": 4,
+    "releaseYear": 2012,
+    "urlToImage": ".//",
+    "manufacturer": "Xiaomi",
+    "color": "white",
+    "camerasNum": 1,
+    "popular": true
+  }
+]

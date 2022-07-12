@@ -1,0 +1,28 @@
+@import "_variables";
+@import "_resetstyle";
+
+// Wrapper------------------------------------
+.wrapper {
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+// Container----------------------------------
+[class*="__container"] {
+  max-width: 1230px;
+  margin: 0 auto;
+  padding: 0 15px;
+  @media (max-width: ($bp1 + px)) {
+    padding: 0 30px;
+  }
+}
+
+// App----------------------------------------
+#cards {
+  border: 2px solid $text-color;
+}
+
+// Footer-------------------------------------
+@import "_footer";
