@@ -9,3 +9,7 @@ export interface IProduct {
   camerasNum: string;
   popular: boolean;
 }
+
+export type Options = { [key: string]: string };
+
+export type Callback = (data?: IProduct[]) => void;

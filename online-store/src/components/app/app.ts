@@ -1,9 +1,18 @@
-class App {
-  render() {
-    const cards = document.querySelector('#cards') as HTMLDivElement;
+import AppController from '../controller/appController';
+import { AppView } from '../view/appView';
+import { IProduct } from '../../types/index';
 
-    cards.innerHTML = 'Product cards';
-    cards.style.backgroundImage = `url(./assets/iphone-11.jpg)`;
+class App {
+  controller: AppController;
+  view: AppView;
+
+  constructor() {
+    this.controller = new AppController();
+    this.view = new AppView();
+  }
+
+  render() {
+    this.controller.getProducts((data) => this.view.renderProducts(data as IProduct[]));
   }
 }
 

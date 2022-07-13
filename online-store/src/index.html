@@ -19,7 +19,9 @@
           <aside class="products__filters"></aside>
           <div class="products__content">
             <div class="products__sort"></div>
-            <div id="cards" class="products__cards"></div>
+            <div id="products" class="products__cards">
+              
+            </div>
           </div>
         </div>
       </div>
@@ -36,5 +38,22 @@
       </div>
     </footer>
   </div>
+
+  <template id="productCardTemp">
+    <div class="products__card card">
+      <div class="card__image">
+        <img src="#" alt="">
+      </div>
+      <h3 class="card__title"></h3>
+      <ul class="card__characteristics characteristics">
+        <li class="characteristics__quantity"></li>
+        <li class="characteristics__year"></li>
+        <li class="characteristics__manufacturer"></li>
+        <li class="characteristics__color"></li>
+        <li class="characteristics__camerasNum"></li>
+        <li class="characteristics__popular"></li>
+      </ul>
+    </div>
+  </template>
 </body>
 </html>
