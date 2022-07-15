@@ -13,6 +13,12 @@ class App {
 
   render() {
     this.controller.getProducts((data) => this.view.renderProducts(data as IProduct[]));
+
+    const productsCards = document.querySelector('.products__cards') as HTMLDivElement;
+
+    productsCards.addEventListener('click', (e) =>
+      this.controller.changeCartScore(e, (value) => this.view.renderCart(value))
+    );
   }
 }
 
