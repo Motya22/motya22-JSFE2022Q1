@@ -35,12 +35,16 @@
   padding: 80px;
 
   &__container {
+    display: flex;
   }
 
   &__filters {
+    flex: 0 0 200px;
+    margin: 0 10px 0 0; 
   }
-
+  
   &__content {
+    flex: 1 1 auto;
   }
 
   &__sort {
@@ -54,6 +58,24 @@
   }
 
   &__card {
+  }
+}
+
+.form {
+
+  &__control {
+  }
+}
+.search {
+  padding: 10px;
+  background-color: $secondary-color;
+  color: $bg-color;
+  border-radius: 5px;
+  border-color: transparent;
+  letter-spacing: 2px;
+
+  &::placeholder {
+    color: $bg-color;
   }
 }
 

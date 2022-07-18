@@ -19,6 +19,16 @@ class App {
     productsCards.addEventListener('click', (e) =>
       this.controller.changeCartScore(e, (value) => this.view.renderCart(value))
     );
+
+    const searchInput = document.querySelector('#searchInput') as HTMLInputElement;
+
+    searchInput.addEventListener('input', (e) =>
+      this.controller.getProducts((data) => {
+        const filteredData = this.controller.filterByName(e, data as IProduct[]);
+
+        this.view.renderProducts(filteredData);
+      })
+    );
   }
 }
 

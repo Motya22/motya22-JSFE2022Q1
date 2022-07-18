@@ -1,5 +1,5 @@
 import AppLoader from './appLoader';
-import { Callback } from '../../types/index';
+import { Callback, IProduct } from '../../types/index';
 import CartChanger from './cartChanger';
 
 class AppController extends AppLoader {
@@ -24,6 +24,17 @@ class AppController extends AppLoader {
       this.cartChanger.changeScore(method, callback);
       card.classList.toggle('active');
     }
+  }
+
+  filterByName(e: Event, data: IProduct[]) {
+    const target = e.target as HTMLInputElement;
+    const value = target.value;
+
+    const filteredData = data.filter((item) =>
+      item.name.toLowerCase().indexOf(value.toLowerCase()) !== -1 ? true : false
+    );
+
+    return filteredData;
   }
 }
 
