@@ -99,7 +99,7 @@ class RaceApi {
     }
   }
 
-  async getWinners({ page, limit = 10, sortBy, order }: { [key: string]: string | number }) {
+  async getWinners({ page, limit = 10, sortBy = '', order = '' }: { [key: string]: string | number }) {
     const fullUrl = `${this.baseUrl}${Path.Winners}?_page=${page}&_limit=${limit}&_sort=${sortBy}&_order=${order}`;
     const response = await fetch(fullUrl);
     const winners = await response.json();

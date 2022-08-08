@@ -21,3 +21,17 @@ export interface IWinner {
   wins: number;
   time: number;
 }
+
+export interface IStore {
+  carsPage: number;
+  cars: ICar[];
+  carsCount: number;
+  winnersPage: number;
+  winners: IWinnerWithCar[];
+  winnersCount: number;
+  view: 'garage' | 'winners';
+}
+
+export interface IWinnerWithCar extends IWinner {
+  car: ICar;
+}
