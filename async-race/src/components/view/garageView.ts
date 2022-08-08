@@ -5,7 +5,7 @@ const getGarageView = ({ carsCount, carsPage, cars }: IStore) => {
   return `
     <h1 class="garage__title">Garage (${carsCount})</h1>
     <h2 class="garage__subtitle">Page #${carsPage}</h2>
-    <ul>
+    <ul class="cars__list">
       ${cars.map((car) => `<li class="cars__item">${getCarView(car)}</li>`).join('')}
     </ul>
   `;

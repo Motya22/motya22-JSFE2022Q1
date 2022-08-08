@@ -12,6 +12,7 @@ export const selectCarListener = async (e: MouseEvent) => {
     const updateColorInput = document.querySelector('#updateColorInput') as HTMLInputElement;
 
     updateNameInput.value = name;
+    updateNameInput.focus();
     updateColorInput.value = color;
     selectedCar = id;
   }

@@ -1,3 +1,4 @@
+import changePageListener from './changePage';
 import createCatListener from './createCar';
 import deleteCarListener from './deleteCar';
 import { selectCarListener } from './selectCar';
@@ -11,6 +12,7 @@ const listener = () => {
     deleteCarListener(e);
     selectCarListener(e);
     updateCarListener(e);
+    changePageListener(e);
   });
 };
 

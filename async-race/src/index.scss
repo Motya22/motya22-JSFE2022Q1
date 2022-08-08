@@ -6,7 +6,7 @@
   border-radius: 50px;
   transition: background-color 0.3s ease-in 0s;
 
-  &:hover {
+  &:hover:not(:disabled) {
     cursor: pointer;
     background-color: #756f75;
   }
@@ -35,6 +35,10 @@
     border-radius: 50px;
     color: inherit;
     background-color: $primary-color;
+
+    &:focus {
+      border: dotted;
+    }
   }
 
   & input[type="color"] {
@@ -78,8 +82,11 @@
 
 .cars {
 
+  &__list {
+    margin: 0 0 20px 0;
+  }
 
-  &__item {
+  &__item:not(:last-child) {
     margin: 0 0 20px 0;
   }
 }

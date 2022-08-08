@@ -4,6 +4,7 @@ import { initialState as store } from '../../store';
 import getGarageView from './garageView';
 import getWinnersView from './winnersView';
 import getControlPanelView from './controlPanelView';
+import getPaginationView from './paginationView';
 
 const render = () => {
   const html = `
@@ -13,6 +14,7 @@ const render = () => {
     <main class="main">
       ${store.view === 'garage' ? getControlPanelView() : ''}
       ${store.view === 'garage' ? getGarageView(store) : getWinnersView(store)}
+      ${store.view === 'garage' ? getPaginationView(store) : ''}
     </main>
   `;
 
